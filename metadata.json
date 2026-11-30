@@ -1,0 +1,6 @@
+{
+  "name": "verifiable-doc-rag-engine",
+  "description": "Offline invoice schema reconciliation and deterministic grounded RAG citation verification engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
